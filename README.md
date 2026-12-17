@@ -1,18 +1,18 @@
-<html>
-  <body>
-    <div align="center">
-        <h1 align="center">Welcome, this is Saqlain Ahmad</h1>
-        <h4 align="center">Web Developer | Full Stack | Java | Freelancer</h4>
-    </div>
-    <br/>
-    <br/>
-    <div>
-      - 🎓 2024 IT(B.Tech) 8.462 CGPA<br>
-      - 💼 Fullstack Web Developer<br>
-      - 📚 Skills: Java | PHP | AWS | CSS | HTML | Flutter | MySQL<br>
-      - 📧 Reach me at: <a href="mailto:saqlainahmad894@gmail.com">saqlainahmad894@gmail.com</a><br>
-      - 🛠️ Critical Thinker and Collaborative Worker<br>
-    </div>
-    <br>
-  </body>
-</html>
+<div align="center">
+  <h1>Hi, I’m Saqlain Ahmad</h1>
+  <p>Web Developer · Full Stack · Java · Freelancer</p>
+  <p>
+    <a href="https://saqlainahmad894.github.io/portfolio/"><b>Portfolio</b></a>
+    ·
+    <a href="mailto:saqlainahmad894@gmail.com">Email</a>
+  </p>
+</div>
+
+<br/>
+
+- 🎓 B.Tech IT, 2024 — 8.462 CGPA  
+- 💼 Full-stack web developer  
+- 📚 Java · PHP · AWS · HTML · CSS · Flutter · MySQL  
+- 🛠️ Critical thinker, works well with a team  
+- 🌐 Site: [saqlainahmad894.github.io/portfolio](https://saqlainahmad894.github.io/portfolio/)  
+- 📧 [saqlainahmad894@gmail.com](mailto:saqlainahmad894@gmail.com)
